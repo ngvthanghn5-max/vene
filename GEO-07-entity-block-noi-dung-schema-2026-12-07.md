@@ -1,112 +1,134 @@
-# GEO-07 — Tuần 2: Nội dung & Schema — Entity Block trang chủ và đồng bộ nội dung
+# GEO-07 — Tuần 2: Nội dung & Schema
 
-**Ngày thực hiện:** 07/12/2026  
-**Website:** https://veneria-energy.com/  
-**Trạng thái:** Hoàn thành Entity Block EN/VI và đồng bộ nội dung các trang chính; còn một số hạng mục tối ưu tiếp (xem phần Điểm cần theo dõi).
+**Ngày cập nhật:** 07/12/2026  
+**Website:** [Trang chủ EN](https://veneria-energy.com/) · [Trang chủ VI](https://veneria-energy.com/vi/)  
+**Phạm vi:** Khối định vị thương hiệu sau Hero; mô tả Organization; phạm vi phục vụ Việt Nam; địa điểm vận hành Khánh Hòa.
 
-## Mục tiêu
+## Trạng thái nghiệm thu
 
-- Biên soạn đoạn định vị 50–70 từ (Ai – Làm gì – Ở đâu – Đối tác – Lịch sử từ 2011) đặt ngay dưới phần Hero trang chủ EN và đồng bộ ngữ nghĩa với bản VI.
-- Làm cho thông tin về Veneria nhất quán giữa các trang (Trang chủ, About, Wind, Projects) và giữa hai ngôn ngữ, để AI dễ trích xuất và không giảm độ tin cậy vì mâu thuẫn.
+> **Nội dung biên tập: hoàn thành. Tích hợp Schema trên trang công khai: chưa xác nhận đạt. Chưa thể kết luận GEO-07 hoàn thành 100%.**
 
-## Công việc đã thực hiện
+Nội dung giới thiệu được đặt sau Hero trên hai trang chủ; mô tả song ngữ đã được lưu trong Rank Math Local SEO. Cache LiteSpeed đã được làm mới thành công. Tuy nhiên, lượt kiểm tra độc lập trước đó chưa tìm thấy thực thể `Organization`, `areaServed` hoặc `location` trong dữ liệu mà trang công khai cung cấp. Sau khi lưu cấu hình và làm mới cache, lượt xác minh mới vẫn chưa tải xong để xác nhận lại. Vì vậy không ghi nhận KPI Schema là đạt.
 
-### 1. Entity Block trang chủ (EN và VI)
+## Mục tiêu GEO-07
 
-Đã thêm khối `<section id="about-veneria">` ngay dưới Hero, gồm nhãn nhỏ, tiêu đề H2 và một đoạn định vị 54 từ.
+Nêu rõ Veneria là ai, cung cấp dịch vụ gì, hoạt động ở đâu, quan hệ với Zeitview và lịch sử từ năm 2011. Thông tin EN/VI cần nhất quán, còn cấu trúc Schema phải được phát hiện trên trang công khai.
 
-**Bản EN:**
+## Nội dung định vị trang chủ
+
+Khối định vị gồm nhãn, tiêu đề H2 và đoạn giới thiệu, đặt sau Hero và trước phần Zeitview.
+
+### English
 
 > Veneria Energy Joint Stock Company is a Vietnamese renewable energy company providing drone inspection for wind turbines and solar plants. Established in November 2011 as a consulting and project development firm, Veneria now inspects wind and solar assets across Vietnam from offices in Hanoi and Khanh Hoa. It is Zeitview's exclusive partner in Vietnam.
 
-**Bản VI:**
+### Tiếng Việt
 
 > Công ty Cổ phần Năng lượng Veneria (Veneria Energy) là doanh nghiệp năng lượng tái tạo của Việt Nam, cung cấp dịch vụ kiểm tra tuabin gió và nhà máy điện mặt trời bằng drone. Thành lập từ tháng 11 năm 2011 với hoạt động tư vấn và phát triển dự án, Veneria hiện kiểm tra tài sản điện gió và điện mặt trời trên khắp Việt Nam từ các văn phòng tại Hà Nội và Khánh Hòa. Veneria là đối tác độc quyền của Zeitview tại Việt Nam.
 
-| Yếu tố | Nội dung |
+| Yếu tố định vị | Thông tin EN/VI |
 |---|---|
-| Ai | Veneria Energy Joint Stock Company, doanh nghiệp năng lượng tái tạo Việt Nam |
+| Ai | Veneria Energy Joint Stock Company / Công ty Cổ phần Năng lượng Veneria |
 | Làm gì | Kiểm tra tuabin gió và nhà máy điện mặt trời bằng drone |
-| Ở đâu | Trên khắp Việt Nam, văn phòng Hà Nội và Khánh Hòa |
-| Đối tác | Đối tác độc quyền của Zeitview tại Việt Nam |
-| Lịch sử | Thành lập tháng 11/2011 (tư vấn và phát triển dự án) |
+| Phạm vi phục vụ | Vietnam / Việt Nam |
+| Địa điểm | Văn phòng Hà Nội; đội vận hành Khánh Hòa |
+| Đối tác | Zeitview; đối tác độc quyền tại Việt Nam |
+| Lịch sử | Thành lập tháng 11/2011; khởi đầu với tư vấn và phát triển dự án |
 
-**Lỗi hiển thị đã xử lý:** trên desktop, dải xanh của Hero tràn xuống đè lên khối mới. Đã thêm padding trên theo media query và một đoạn script nhỏ tự đo độ tràn để chừa khoảng trống. Đã kiểm tra ở độ rộng 1920, 1440 và 1024 px.
+## Thay đổi đã thực hiện
 
-### 2. Schema tổ chức (Rank Math Local SEO)
+### Mô tả doanh nghiệp trong Rank Math
 
-Đã điền thông tin Organization/LocalBusiness trong Rank Math (địa chỉ Hà Nội và Khánh Hòa, điện thoại, email). Đã kiểm tra JSON-LD trên trang public: có Organization, WebSite, WebPage, Person và Article.
+Trường mô tả tổ chức trong **Rank Math → Titles & Meta → Local SEO** có nội dung song ngữ, nêu dịch vụ drone cho điện gió và điện mặt trời, phạm vi Việt Nam, văn phòng Hà Nội và Khánh Hòa, mốc 2011 và quan hệ với Zeitview. Đã lưu lại cấu hình trong lần rà soát này.
 
-### 3. Dọn nội dung mẫu và liên hệ
+Rank Math hiện khai báo Hà Nội là địa chỉ chính. Không thay địa chỉ trụ sở này bằng địa chỉ Khánh Hòa; Khánh Hòa là địa điểm đội vận hành.
 
-- Widget Side Area "Contact us": thay thông tin mẫu bằng địa chỉ thật (Hà Nội, Khánh Hòa), điện thoại và email.
-- Widget Side Area "About": thay câu giới thiệu mẫu bằng câu mô tả Veneria cung cấp giải pháp kiểm tra bằng drone cho điện gió và điện mặt trời tại Việt Nam.
-- Hai widget liên hệ ở footer được giữ nguyên.
+### Dữ liệu Schema bổ sung
 
-### 4. Trang Wind: thêm mục dự án tiêu biểu (EN và VI)
+Đã có nỗ lực thêm JSON-LD vào trang chủ EN/VI để khai báo:
 
-Đã thêm mục dự án trước khối CTA ở cả hai ngôn ngữ:
-- Ea Nam, Đắk Lắk: 400 MW, 84 tuabin, 252 cánh được kiểm tra.
-- Bảng các dự án khác, gồm Tài Tâm, Quảng Trị (50 MW, Envision, kiểm tra bên trong và bên ngoài cánh).
-- Liên kết sang trang Projects.
+- `@type: Organization`
+- `@id: https://veneria-energy.com/#organization`
+- `areaServed: Vietnam / Việt Nam`
+- `location` tại Khánh Hòa cùng `PostalAddress`
 
-Theo yêu cầu, đã bỏ mốc "báo cáo bàn giao sau 3–5 ngày" và bỏ dòng Ea Nam khỏi bảng vì đã nêu riêng ở phần trên.
+**Lưu ý nghiệm thu:** Trạng thái trong trình dựng trang hoặc việc nhấn Lưu không chứng minh rằng JSON-LD đã được xuất ra HTML công khai. Trình kiểm tra độc lập chưa phát hiện các thuộc tính trên, do đó phần này đang được xem là **chưa đạt xác minh**, không ghi là hoàn thành.
 
-### 5. Xử lý mâu thuẫn nội dung
+### Cache và trang hiển thị
 
-| Trang | Trước | Sau |
+- LiteSpeed Cache báo: **“Purged all caches successfully.”**
+- Trang chủ VI công khai hiển thị khối định vị sau Hero.
+- Elementor cho thấy nội dung định vị có trên các trang chủ EN/VI; vị trí trong giao diện được xác nhận trong trình dựng.
+- Footer công khai có thông tin địa chỉ Hà Nội và Khánh Hòa.
+- Các điểm trên xác nhận nội dung nhìn thấy và thao tác làm mới cache; chúng không thay thế kiểm tra Schema trên HTML công khai.
+
+## Kết quả kiểm tra độc lập
+
+Công cụ đã dùng: [Schema.org Markup Validator](https://validator.schema.org/). Đây là trình kiểm tra Schema.org độc lập, **không phải Google Search Console hoặc Google Rich Results Test**.
+
+| URL | Kết quả lượt kiểm tra đã đọc được | Kết luận cho GEO-07 |
 |---|---|---|
-| Projects EN, dự án Tai Tam | External Blade Inspections | Internal and External Blade Inspections |
-| Dự án VI, dự án Tài Tâm | Kiểm tra bề mặt ngoài cánh tuabin | Kiểm tra bên trong và bên ngoài cánh tuabin |
-| About EN và VI | Nêu "autonomous blade inspections" và "structural assessments of towers and nacelles" nhưng không có trang nào chứng minh | Viết lại theo phạm vi đã xác thực: kiểm tra bên trong và bên ngoài cánh, kiểm tra nhà máy điện mặt trời, drone hỗ trợ AI, ảnh độ phân giải cao, camera nhiệt |
+| [EN](https://veneria-energy.com/) | 6 lỗi thuộc nhóm microformat `hentry`; phát hiện `WebPage` và `Article`; không thấy `Organization`, `areaServed` hoặc `location` | Chưa đạt xác minh Schema |
+| [VI](https://veneria-energy.com/vi/) | 4 lỗi thuộc nhóm microformat `hentry`; phát hiện `WebPage` và `Article`; không thấy `Organization`, `areaServed` hoặc `location` | Chưa đạt xác minh Schema |
 
-### 6. Trang About (EN và VI)
+Lỗi `hentry` là kết quả riêng của dữ liệu microformat hiện có. Dù các lỗi này có thể không liên quan trực tiếp đến Organization Schema, yêu cầu cốt lõi của GEO-07 vẫn chưa được xác nhận vì Validator không thấy thực thể và thuộc tính cần nghiệm thu.
 
-- Viết lại đoạn "About Us / Về chúng tôi", bổ sung dự án Ea Nam, Tài Tâm và văn phòng Hà Nội, Khánh Hòa.
-- Xóa tiêu đề "our partners / Meet Our Clients" (VI: "Đối tác của chúng tôi / Khách hàng của chúng tôi") và dải logo khách hàng. Khối giới thiệu Zeitview được giữ nguyên.
-- Khối lãnh đạo EN: đổi tên sang không dấu (Nguyen Duc Dung, Nguyen Minh Tuan, Han The Phong), cả tên hiển thị và alt ảnh.
-- Khối lãnh đạo VI: thay bằng cùng cấu trúc và CSS với bản EN (nền kéo hết chiều ngang, 3 thẻ bằng nhau), nội dung dịch sang tiếng Việt và giữ tên có dấu. Đo ở 1440 px: 3 thẻ rộng 387 px, cao 550 px, không cuộn ngang.
+Sau khi lưu lại Local SEO và làm mới cache, lượt chạy xác minh tiếp theo không tải hoàn tất trong phiên này. Vì vậy không dùng lượt đó để thay thế kết quả đã đọc được ở bảng trên.
 
-## Rà soát sau khi hoàn thành
+## Tiêu chí nghiệm thu GEO-07
 
-Đã quét trang public EN và VI (07/12/2026):
+| KPI | Trạng thái | Bằng chứng / việc còn thiếu |
+|---|---|---|
+| Đoạn định vị EN 50–70 từ trả lời ai/làm gì/ở đâu/đối tác/lịch sử | Đạt về nội dung | Đoạn EN đã đặt trên trang chủ |
+| Nội dung VI tương đương ngữ nghĩa với EN | Đạt về nội dung | Đoạn VI đã đặt trên trang chủ |
+| Khối định vị xuất hiện sau Hero trên EN và VI | Đạt về hiển thị trong Elementor | Cần kiểm tra hiển thị trực tiếp ở cả hai URL nếu nghiệm thu giao diện |
+| Mô tả Organization song ngữ được lưu trong Rank Math | Đạt về cấu hình | Đã rà soát và nhấn lưu Local SEO |
+| Schema Organization được phát hiện trên trang công khai EN/VI | **Chưa đạt xác minh** | Validator chưa thấy `Organization` |
+| `areaServed` khai báo Việt Nam trong Schema công khai | **Chưa đạt xác minh** | Validator chưa thấy thuộc tính |
+| `location`/địa chỉ vận hành Khánh Hòa trong Schema công khai | **Chưa đạt xác minh** | Validator chưa thấy thuộc tính |
+| Kiểm tra độc lập sau khi làm mới cache | **Chưa hoàn tất** | Cache đã làm mới; lượt kiểm tra sau đó chưa trả kết quả cuối |
 
-| Hạng mục | Kết quả |
-|---|---|
-| `llms.txt`, `robots.txt`, `sitemap_index.xml` | Hoạt động (200) |
-| Canonical, Open Graph, hreflang (trang chủ, About, Projects, Wind) | Có |
-| Schema | Organization, WebSite, WebPage, Person, Article; **chưa có Service và FAQPage** |
-| Title và meta description | Nhiều trang vẫn dùng mặc định ("About Us - veneria-energy.com", mô tả About chỉ là tên công ty, mô tả Projects bị cắt, mô tả News lấy từ bài 2020) |
-| Thẻ H1 | Thiếu ở trang chủ, About, Projects, Solar, News; trang Wind chỉ có "Wind Inspection" |
-| hreflang | Thiếu ở Solar và Services |
+## Kết luận nghiệm thu GEO-07
 
-## Điểm cần theo dõi
+**Chưa thể ghi “Hoàn thành 100% theo KPI đã nêu.”**
 
-1. Viết lại title và meta description (EN và VI) cho các trang chính, đưa vào từ khóa "wind turbine drone inspection Vietnam".
-2. Bổ sung hoặc chỉnh H1.
-3. Thêm schema Service cho Wind và Solar, thêm mục FAQ rồi FAQPage schema cho trang Wind.
-4. Thêm hreflang cho Solar và Services.
-5. Thêm đoạn mô tả quy trình kiểm tra trên trang Wind (không ghi mốc thời gian).
-6. Cần chủ website cung cấp hoặc xác nhận: tên dùng trong schema (thương hiệu hay tên pháp lý), logo vuông, con số "16 dự án, khoảng 1.340 MW" (chưa đăng), cập nhật địa chỉ trên Geospatial World, Google Business Profile, bài LinkedIn về Ea Nam (đã có bản nháp, chưa đăng).
-7. Chưa kiểm tra bản mobile của khối lãnh đạo ở cả hai ngôn ngữ.
-8. Các dự án điện gió còn lại trên trang Projects vẫn ghi "External Blade Inspections"; cần xác nhận phạm vi thực tế từng dự án trước khi sửa.
+Phần nội dung định vị và mô tả doanh nghiệp đã được cập nhật; cache đã làm mới. Nhưng tiêu chí Schema quan trọng nhất — công cụ độc lập nhận diện Organization, phạm vi phục vụ Việt Nam và địa điểm vận hành Khánh Hòa trên cả EN và VI — chưa được chứng minh bằng kết quả công khai. Trạng thái phù hợp hiện tại là **đã hoàn thành nội dung, còn mở bước tích hợp/xác minh Schema**.
 
-## Kết quả nghiệm thu
+Chỉ đổi kết luận thành **“Hoàn thành 100% theo KPI đã nêu.”** sau khi Validator đọc được các thuộc tính yêu cầu trên cả hai URL. Google Search Console chưa được dùng để xác nhận Schema trong lần nghiệm thu này; Rich Results Test của Google là công cụ bổ sung cho các kết quả nhiều định dạng mà Google hỗ trợ, không thay thế việc kiểm tra toàn bộ thuộc tính Schema.org.
 
-- **Entity Block nổi bật đầu trang chủ EN và VI, 54 từ, đủ 5 yếu tố Ai – Làm gì – Ở đâu – Đối tác – Lịch sử:** Đạt.
-- **Ngữ nghĩa EN và VI khớp nhau:** Đạt.
-- **Không bị Hero đè trên desktop (1920, 1440, 1024 px):** Đạt.
-- **Nội dung About, Wind, Projects không còn mâu thuẫn về phạm vi kiểm tra (riêng dự án Tài Tâm và các tuyên bố đã gỡ):** Đạt.
-- **Tiến độ tổng thể hạng mục GEO-07:** **100% cho Entity Block**; các hạng mục nội dung và schema liên quan còn mở như danh sách trên.
+## Bước bắt buộc để đóng GEO-07
+
+1. Xác định điểm chèn JSON-LD đang được xuất ra HTML công khai trên cả hai trang.
+2. Chỉnh cách chèn để chỉ có một thực thể Organization chính, dùng chung `@id`; không tạo Organization trùng lặp.
+3. Làm mới cache sau khi lưu.
+4. Chạy lại [Schema.org Markup Validator](https://validator.schema.org/) với từng URL EN và VI.
+5. Xác nhận cả hai trang có `Organization`, `areaServed` là Việt Nam, và `location` chứa địa chỉ đội vận hành Khánh Hòa.
+6. Ghi ngày, URL, kết quả validator và ảnh chụp bằng chứng vào mục nghiệm thu; khi đạt mới đổi trạng thái sang hoàn thành 100%.
+
+## Hạng mục GEO khác còn mở
+
+Các mục sau không thuộc KPI GEO-07 đang nghiệm thu và cần theo dõi riêng:
+
+1. Viết lại title và meta description cho các trang chính EN/VI.
+2. Rà soát và bổ sung H1 cho trang chủ, About, Projects, Solar, News và Wind.
+3. Bổ sung Schema Service cho dịch vụ Wind/Solar và FAQPage khi có nội dung FAQ phù hợp.
+4. Bổ sung hreflang cho Solar và Services.
+5. Bổ sung quy trình kiểm tra ở trang Wind; không tự đặt thời gian bàn giao chưa được xác nhận.
+6. Xác nhận tên pháp lý/thương hiệu, logo vuông và số liệu dự án trước khi đưa vào Schema.
+7. Kiểm tra thông tin tại hồ sơ ngoài website như Google Business Profile và Geospatial World.
+8. Xác nhận phạm vi thực tế của từng dự án trước khi chỉnh nội dung Projects.
+9. Rà soát hiển thị mobile của khối lãnh đạo trên About EN/VI.
 
 ## Liên kết kiểm chứng
 
-- Trang chủ EN: https://veneria-energy.com/
-- Trang chủ VI: https://veneria-energy.com/vi/
-- About EN: https://veneria-energy.com/about-us/
-- About VI: https://veneria-energy.com/vi/ve-chung-toi/
-- Wind EN: https://veneria-energy.com/wind-inspection/
-- Wind VI: https://veneria-energy.com/vi/he-thong-dien-gio/
-- Projects EN: https://veneria-energy.com/projects/
-- Projects VI: https://veneria-energy.com/vi/du-an/
-- llms.txt: https://veneria-energy.com/llms.txt
+- [Trang chủ EN](https://veneria-energy.com/)
+- [Trang chủ VI](https://veneria-energy.com/vi/)
+- [About EN](https://veneria-energy.com/about-us/)
+- [About VI](https://veneria-energy.com/vi/ve-chung-toi/)
+- [Wind EN](https://veneria-energy.com/wind-inspection/)
+- [Wind VI](https://veneria-energy.com/vi/he-thong-dien-gio/)
+- [Projects EN](https://veneria-energy.com/projects/)
+- [Projects VI](https://veneria-energy.com/vi/du-an/)
+- [Schema.org `areaServed`](https://schema.org/areaServed)
+- [Schema.org `location`](https://schema.org/location)
+
